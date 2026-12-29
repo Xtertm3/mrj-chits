@@ -3,7 +3,7 @@ import react from '@vitejs/plugin-react'
 
 // Same routing as vercel.json, for `npm run dev` and `npm run preview`.
 // Note: this is the live API, so signing in locally works on the company's real data.
-const API = 'https://mrj-chits-api.mrj-chits.workers.dev'
+const API = 'https://mrj-chits-api.chit-master-api.workers.dev'
 const APPS = 'https://chits-software.vercel.app'
 
 const proxy = {
