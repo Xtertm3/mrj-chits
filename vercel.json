@@ -3,7 +3,23 @@
   "outputDirectory": "dist",
   "rewrites": [
     {
-      "source": "/(.*)",
+      "source": "/api/:path*",
+      "destination": "https://mrj-chits-api.mrj-chits.workers.dev/api/:path*"
+    },
+    {
+      "source": "/login",
+      "destination": "/apps/login.html"
+    },
+    {
+      "source": "/apps/:file(office\\.html|member\\.html|agent\\.html|join\\.html|online\\.js|acdoc\\.js)",
+      "destination": "https://chits-software.vercel.app/apps/:file"
+    },
+    {
+      "source": "/apps/fix/:file",
+      "destination": "https://chits-software.vercel.app/apps/fix/:file"
+    },
+    {
+      "source": "/((?!apps/|api/).*)",
       "destination": "/index.html"
     }
   ]

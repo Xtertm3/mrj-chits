@@ -28,7 +28,7 @@ const Contact = () => {
 
     try {
       // Create mailto link
-      const mailtoLink = `mailto:info@mrjchits.com?subject=${encodeURIComponent(
+      const mailtoLink = `mailto:info@mrjchits.co.in?subject=${encodeURIComponent(
         formData.subject || 'Contact Form Submission'
       )}&body=${encodeURIComponent(
         `Name: ${formData.name}\nEmail: ${formData.email}\nPhone: ${formData.phone}\n\nMessage:\n${formData.message}`
@@ -197,7 +197,7 @@ const Contact = () => {
                     <FaEnvelope />
                   </div>
                   <h3>Email Us</h3>
-                  <p>info@mrjchits.com</p>
+                  <p>info@mrjchits.co.in</p>
                 </div>
 
                 <div className="info-card">

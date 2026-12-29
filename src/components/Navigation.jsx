@@ -52,6 +52,10 @@ const Navigation = () => {
                 </Link>
               </li>
             ))}
+            <li className="nav-item">
+              {/* Plain link, not a router Link: /login is a separate page outside this React app */}
+              <a href="/login" className="nav-login">Login</a>
+            </li>
           </ul>
 
           <div className="mobile-menu-icon" onClick={() => setIsOpen(!isOpen)}>

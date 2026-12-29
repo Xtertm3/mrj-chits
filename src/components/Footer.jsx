@@ -69,7 +69,7 @@ const Footer = () => {
               </li>
               <li>
                 <FaEnvelope />
-                <span>info@mrjchits.com</span>
+                <span>info@mrjchits.co.in</span>
               </li>
             </ul>
           </div>
