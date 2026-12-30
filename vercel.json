@@ -11,6 +11,10 @@
       "destination": "/apps/login.html"
     },
     {
+      "source": "/privacy",
+      "destination": "/privacy.html"
+    },
+    {
       "source": "/apps/:file(office\\.html|member\\.html|agent\\.html|join\\.html|online\\.js|acdoc\\.js)",
       "destination": "https://chits-software.vercel.app/apps/:file"
     },

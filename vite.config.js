@@ -11,10 +11,10 @@ const proxy = {
   '^/apps/((office|member|agent|join)\\.html|(online|acdoc)\\.js|fix/)': { target: APPS, changeOrigin: true }
 }
 
-// /login is the sign-in page in public/apps/login.html
+// /login is the sign-in page in public/apps/login.html, /privacy is public/privacy.html
 const useLogin = (server) => {
   server.middlewares.use((req, res, next) => {
-    req.url = req.url.replace(/^\/login(?=\?|$)/, '/apps/login.html')
+    req.url = req.url.replace(/^\/login(?=\?|$)/, '/apps/login.html').replace(/^\/privacy(?=\?|$)/, '/privacy.html')
     next()
   })
 }
